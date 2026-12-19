@@ -7,7 +7,7 @@
 <meta name="description" content="Meta Ads specialist for lead quality, WhatsApp sales and e-commerce campaigns. 200+ campaigns across Pakistan, UAE, UK and US.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;1,9..144,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
 <style>
 :root{--base:#111113;--surf:#1C1C20;--ivory:#F6F3EC;--amber:#F2B705;--ink:#1A1A1A;--burg:#7A1F2B;--mute-d:#A8A49B;--mute-l:#5c584f;--line-d:#2c2c32;--line-l:#ddd8cb}
@@ -181,6 +181,167 @@ footer a:hover{color:var(--amber)}
 @media(min-width:992px){.slide{flex-basis:calc(33.333% - 13.34px)}}
 @media (prefers-reduced-motion:reduce){.track{scroll-behavior:auto}}
 </style>
+<style id="refine">
+:root{--serif:"Fraunces",Georgia,"Times New Roman",serif;--ease:cubic-bezier(.22,.7,.18,1)}
+::selection{background:var(--amber);color:var(--base)}
+body{font-size:1.04rem;line-height:1.7;-webkit-font-smoothing:antialiased}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:60;opacity:.06;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.8' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+p{text-wrap:pretty}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;letter-spacing:-.012em;text-wrap:balance}
+h1{font-size:clamp(2.6rem,6vw,4.9rem);line-height:1.02;letter-spacing:-.028em;font-weight:400}
+h2{font-size:clamp(2.1rem,4.2vw,3.4rem);font-weight:400;letter-spacing:-.02em;margin-bottom:20px}
+h3{font-size:1.3rem}
+section{padding:clamp(84px,11vw,150px) 0;scroll-margin-top:72px}
+.wrap{max-width:1180px;padding:0 clamp(20px,4vw,40px)}
+.label{font-size:.72rem;letter-spacing:.18em;text-transform:uppercase;gap:16px;margin-bottom:24px}
+.label:before{display:none}
+.label:after{content:"";width:56px;height:1px;background:currentColor;opacity:.45;transform-origin:left;transition:transform 1.2s var(--ease) .25s}
+.js .label:not(.in):after{transform:scaleX(0)}
+.lead{font-size:1.15rem;line-height:1.65;max-width:560px}
+#pg{position:fixed;top:0;left:0;width:100%;height:2px;background:var(--amber);transform:scaleX(0);transform-origin:left;z-index:70}
+/* buttons */
+.btn{position:relative;overflow:hidden;isolation:isolate;border-radius:2px;padding:15px 26px;font-size:.9rem;letter-spacing:.03em;gap:14px;transition:color .45s var(--ease),border-color .45s}
+.btn:hover{transform:none;box-shadow:none}
+.btn:before{content:"";position:absolute;inset:0;background:var(--ivory);transform:translateY(101%);transition:transform .5s var(--ease);z-index:-1}
+.btn:hover:before{transform:none}
+.btn:after{content:"\2192";transition:transform .4s var(--ease)}
+.btn:hover:after{transform:translateX(5px)}
+.btn.ghost:before{background:var(--amber)}
+.btn.ghost:hover{background:transparent;color:var(--base);border-color:var(--amber)}
+/* header */
+header{background:rgba(17,17,19,.8);transition:background .4s,border-color .4s}
+.nav{height:76px;transition:height .45s var(--ease)}
+header.sc .nav{height:58px}
+header.sc{background:rgba(17,17,19,.94)}
+.logo{font-family:var(--serif);font-weight:500;font-size:1.3rem;letter-spacing:-.01em}
+.logo b{font-style:italic;font-weight:400}
+.nav ul{gap:36px}
+.nav ul a{position:relative;padding:6px 0;font-size:.86rem;letter-spacing:.03em}
+.nav ul a:after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:var(--amber);transform:scaleX(0);transform-origin:right;transition:transform .5s var(--ease)}
+.nav ul a:hover:after{transform:scaleX(1);transform-origin:left}
+.nav .btn{padding:10px 18px;font-size:.8rem}
+/* hero */
+.hero{padding:clamp(72px,10vw,140px) 0 clamp(72px,9vw,120px)}
+.hero:before{display:none}
+.hero h1{max-width:12.5em}
+.hero h1 span{box-shadow:none}
+.hero h1 em{font-style:italic;color:var(--amber);font-weight:400}
+.hero .lead{font-size:1.2rem;margin-top:6px}
+.hero .btns{margin-top:40px}
+.fig{position:relative;margin:0 0 56px;max-width:300px}
+.fig:before{content:"";position:absolute;inset:16px -14px -16px 16px;border:1px solid var(--amber);transition:transform .9s var(--ease)}
+.fig:hover:before{transform:translate(8px,8px)}
+.fig .hero-photo{position:relative;display:block;width:100%;height:auto;aspect-ratio:4/5;border-radius:2px;border:0;box-shadow:none;margin:0;object-fit:cover;object-position:50% 16%}
+.fig figcaption{position:relative;margin-top:34px;font-size:.78rem;letter-spacing:.06em;color:var(--mute-d)}
+.fig figcaption b{display:block;font-family:var(--serif);font-weight:500;font-size:1.05rem;letter-spacing:0;color:var(--ivory);margin-bottom:2px}
+@media(min-width:992px){.hero .wrap{grid-template-columns:1fr 380px;column-gap:80px}.hero .fig{grid-column:2;grid-row:1/span 4;max-width:none;width:380px;margin:0;justify-self:center}}
+/* marquee */
+.mq{background:var(--amber);color:var(--base);overflow:hidden;white-space:nowrap;padding:16px 0;font-family:var(--serif);font-style:italic;font-size:1.2rem}
+.mq-t{display:inline-flex;animation:mq 46s linear infinite}
+.mq:hover .mq-t{animation-play-state:paused}
+.mq span{position:relative;padding:0 34px}
+.mq span:after{content:"";position:absolute;right:-3px;top:50%;width:6px;height:6px;margin-top:-3px;background:var(--burg);transform:rotate(45deg)}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* stats */
+.stat strong{font-family:var(--serif);font-weight:400;font-size:clamp(2.4rem,4.4vw,3.6rem);letter-spacing:-.03em;line-height:1;box-shadow:none;font-variant-numeric:tabular-nums}
+.stat span{font-size:.78rem;letter-spacing:.06em;text-transform:uppercase;margin-top:14px;max-width:18ch}
+@media(min-width:768px){.stat{padding:6px 28px;border-left:1px solid var(--line-l)}.stat:first-child{border-left:0;padding-left:0}}
+/* services: split layout, rows not cards */
+#services .grid{display:block;margin-top:48px}
+#services .card{background:none;border:0;border-top:1px solid var(--line-d);border-radius:0;padding:32px 0;display:grid;grid-template-columns:68px 1fr}
+#services .card:last-child{border-bottom:1px solid var(--line-d)}
+#services .card:hover{transform:none;border-top-color:var(--amber);padding-left:14px}
+#services .card .num{grid-row:1/span 2;font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.05rem;margin:5px 0 0}
+#services .card h3{font-size:clamp(1.35rem,2.2vw,1.7rem)}
+#services .card ul{display:flex;flex-wrap:wrap;margin-top:12px}
+#services .card li{padding:0;font-size:.92rem}
+#services .card li:before{content:"/";font-family:inherit;font-weight:400;position:static;font-size:inherit;margin:0 12px;color:var(--amber)}
+#services .card li:first-child:before{content:none}
+@media(min-width:992px){#services .wrap{display:grid;grid-template-columns:5fr 7fr;column-gap:96px;align-items:start}#services .sh{grid-column:1;position:sticky;top:120px}#services .grid{grid-column:2;margin-top:0}}
+/* work */
+#work h2,#contact h2{max-width:20ch}
+.tab{border-radius:2px;font-size:.8rem;letter-spacing:.05em;padding:11px 20px}
+.cl-head h3{font-size:clamp(1.7rem,3vw,2.3rem);font-weight:400}
+.cl-head .tag{letter-spacing:.14em;text-transform:uppercase;font-size:.7rem}
+.cl-head .result{font-family:var(--serif);font-style:italic;font-weight:400;font-size:1.3rem;letter-spacing:0}
+.slide{background:none;border:0;border-radius:0;overflow:visible}
+.shot{aspect-ratio:4/5;background:#e8e3d5;border-radius:3px;box-shadow:0 22px 44px -24px rgba(26,26,26,.45)}
+.shot img{object-fit:contain;background:#e8e3d5;transition:transform 1.2s var(--ease)}
+.slide:hover .shot img{transform:scale(1.045)}
+.slide-body{padding:18px 2px 4px}
+.slide-body .tag{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute-l)}
+.slide-body h4{font-family:var(--serif);font-weight:500;font-size:1.15rem;margin-top:4px}
+.light .slide{color:var(--ink)}
+.sl-btn{border-radius:2px}
+.cl-head.swap{animation:rise .8s var(--ease)}
+.track.swap .slide{animation:rise .9s var(--ease) both}
+.track.swap .slide:nth-child(2){animation-delay:.1s}.track.swap .slide:nth-child(3){animation-delay:.2s}.track.swap .slide:nth-child(n+4){animation-delay:.3s}
+.lb{display:grid;visibility:hidden;opacity:0;transition:opacity .45s,visibility .45s;backdrop-filter:blur(8px)}
+.lb.open{visibility:visible;opacity:1}
+.lb img{transform:scale(.94);transition:transform .7s var(--ease)}
+.lb.open img{transform:none}
+.lb button{border-radius:2px}
+/* stories: hairline mosaic */
+#stories .grid{gap:0;margin-top:56px;border-top:1px solid var(--line-d);border-left:1px solid var(--line-d)}
+@media(min-width:992px) and (max-width:1099px){#stories .grid.three{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1100px){#stories .grid.three{grid-template-columns:repeat(4,1fr)}}
+#stories .story{background:transparent;border:0;border-right:1px solid var(--line-d);border-bottom:1px solid var(--line-d);border-radius:0;padding:32px 28px;gap:20px;min-height:240px}
+#stories .story:hover{background:var(--surf);transform:none}
+.dp{width:58px;height:58px;border:1px solid var(--line-d);box-shadow:none;font-family:var(--serif);font-weight:500;font-size:1.2rem;transition:border-color .5s}
+.story:hover .dp{border-color:var(--amber)}
+.story h3{font-size:1.3rem}
+.story .handle{font-size:.8rem}
+.story p{font-size:.9rem;line-height:1.55}
+.story .ig{border:0;border-radius:0;padding:0;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+.story .ig:hover{background:none;color:var(--ivory)}
+.story .ig:after{content:"\2197";transition:transform .4s var(--ease)}
+.story:hover .ig:after{transform:translate(4px,-4px)}
+/* why */
+.why>div{padding:38px 0;gap:32px;transition:padding .5s var(--ease)}
+.why>div:hover{border-top-color:var(--amber);padding-left:14px}
+.why .num{font-family:var(--serif);font-style:italic;font-weight:400;font-size:2.3rem;min-width:88px;line-height:1;margin:0}
+.why .num:after{display:none}
+.why h3{font-size:clamp(1.4rem,2.4vw,1.8rem)}
+.why p{max-width:54ch;font-size:.98rem}
+/* contact */
+.cbtn{border-radius:2px;background:transparent;font-size:.95rem}
+.cbtn:hover{transform:none;background:var(--ink);color:var(--ivory);border-color:var(--ink)}
+.cbtn.main{background:var(--amber)}
+.cbtn.main:hover{background:var(--ink);color:var(--amber)}
+.social a{border-radius:2px;font-size:.88rem}
+.formcard{border-radius:2px;border:1px solid var(--line-d);box-shadow:none;padding:clamp(26px,4vw,46px);color-scheme:dark}
+.formcard label{font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mute-d)}
+.formcard input,.formcard select,.formcard textarea{background:transparent;color:var(--ivory);border:0;border-bottom:1px solid #4a4a52;border-radius:0;padding:10px 0 12px;transition:border-color .35s,box-shadow .35s}
+.formcard input:focus-visible,.formcard select:focus-visible,.formcard textarea:focus-visible{outline:0;border-bottom-color:var(--amber);box-shadow:0 1px 0 var(--amber)}
+.formcard select option{color:#1A1A1A}
+.formcard .btn{justify-content:space-between}
+/* footer */
+footer{border-top:1px solid var(--line-d);padding:0 0 28px}
+footer .bigmark{font-family:var(--serif);font-weight:400;font-size:clamp(2.6rem,11.5vw,10.5rem);line-height:.9;letter-spacing:-.04em;color:var(--surf);text-align:center;white-space:nowrap;overflow:hidden;padding:56px 0 44px;transition:color .9s var(--ease)}
+footer:hover .bigmark{color:#2b2b31}
+footer .wrap{padding-top:22px;border-top:1px solid var(--line-d)}
+.wa-float{border-radius:2px;padding:13px 20px;font-size:.84rem;letter-spacing:.04em;box-shadow:0 14px 30px rgba(0,0,0,.4)}
+.rf .wa-float{opacity:0;transform:translateY(16px);pointer-events:none;transition:opacity .5s,transform .6s var(--ease)}
+.rf .wa-float.on{opacity:1;transform:none;pointer-events:auto}
+/* scroll reveals */
+.js .reveal{transform:translateY(18px);transition:opacity 1s var(--ease) var(--d,0s),transform 1s var(--ease) var(--d,0s),padding .5s var(--ease),border-color .4s,background .5s var(--ease),color .4s}
+.js .reveal.in{transform:none}
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+/* keyframes */
+@keyframes rise{from{opacity:0;transform:translateY(20px)}}
+@keyframes unveil{from{clip-path:inset(100% 0 0 0);transform:scale(1.12)}}
+@keyframes wordup{to{transform:none}}
+@media(prefers-reduced-motion:no-preference){
+ .hero .label,.hero .lead,.hero .btns,.fig figcaption{animation:rise 1s var(--ease) both}
+ .hero .label{animation-delay:.1s}.hero .lead{animation-delay:.8s}.hero .btns{animation-delay:.95s}.fig figcaption{animation-delay:1.3s}
+ .fig .hero-photo{animation:unveil 1.4s var(--ease) .2s both}
+ .fig:before{animation:rise 1.2s var(--ease) 1s both}
+ .w{display:inline-block;overflow:hidden;vertical-align:top;padding:.1em .08em .14em;margin:-.1em -.08em -.14em}
+ .w>i{display:inline-block;font-style:inherit;transform:translateY(115%);animation:wordup 1s var(--ease) forwards;animation-delay:calc(.2s + var(--i)*.07s)}
+}
+@media(prefers-reduced-motion:reduce){.mq-t{animation:none}.btn:before,.fig:before{transition:none}}
+</style>
 <link rel="canonical" href="https://www.example.com/">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
@@ -193,8 +354,9 @@ footer a:hover{color:var(--amber)}
 </script>
 </head>
 <body>
+<div id="pg" aria-hidden="true"></div>
 <header><div class="wrap nav">
- <a class="logo" href="#top">Muhammad <b>Zeeshan</b></a>
+ <a class="logo" href="#top">Muhammad <b>Zeshan</b></a>
  <ul><li><a href="#services">Services</a></li><li><a href="#work">Work</a></li><li><a href="#stories">Success stories</a></li><li><a href="#why">Why me</a></li></ul>
  <a class="btn" href="#contact">Work with me</a>
 </div></header>
@@ -202,9 +364,9 @@ footer a:hover{color:var(--amber)}
 <main id="top">
 <!-- HERO -->
 <section class="hero dark"><div class="wrap">
- <img class="hero-photo" src="/assets/photo.jpeg" alt="Muhammad Zeshan, Meta Ads specialist" width="1024" height="1536">
+ <figure class="fig"><img class="hero-photo" src="assets/photo.jpeg" alt="Muhammad Zeshan, Meta Ads specialist" width="1024" height="1536"><figcaption><b>Muhammad Zeshan</b>Meta Ads specialist</figcaption></figure>
  <p class="label">Meta Ads specialist · Pakistan, UAE, UK, US</p>
- <h1>I run Meta ads that bring in <span>real customers</span>, not just clicks.</h1>
+ <h1>I run Meta ads that bring in <em>real customers</em>, not just clicks.</h1>
  <p class="lead">Lead quality, WhatsApp sales and e-commerce campaigns, with tracking set up first.</p>
  <div class="btns">
   <a class="btn" href="#contact">Work with me</a>
@@ -212,8 +374,10 @@ footer a:hover{color:var(--amber)}
  </div>
 </div></section>
 
+<div class="mq" aria-hidden="true"><div class="mq-t"><span>Facebook Ads</span><span>Instagram Ads</span><span>WhatsApp campaigns</span><span>Lead quality</span><span>E-commerce sales</span><span>Meta Pixel</span><span>Conversions API</span><span>Google Tag Manager</span><span>Clear reporting</span><span>Facebook Ads</span><span>Instagram Ads</span><span>WhatsApp campaigns</span><span>Lead quality</span><span>E-commerce sales</span><span>Meta Pixel</span><span>Conversions API</span><span>Google Tag Manager</span><span>Clear reporting</span></div></div>
+
 <!-- PROOF -->
-<section class="light" style="padding:48px 0"><div class="wrap"><div class="stats">
+<section class="light" style="padding:clamp(48px,6vw,84px) 0"><div class="wrap"><div class="stats">
  <div class="stat"><strong>3+</strong><span>Years running Meta Ads</span></div>
  <div class="stat"><strong>200+</strong><span>Campaigns set up</span></div>
  <div class="stat"><strong>1,591</strong><span>Conversations in the work below</span></div>
@@ -222,8 +386,8 @@ footer a:hover{color:var(--amber)}
 
 <!-- SERVICES -->
 <section id="services" class="dark"><div class="wrap">
- <p class="label">What I do</p>
- <h2>Six things I do well.</h2>
+ <div class="sh"><p class="label">What I do</p>
+ <h2>Where I can help.</h2></div>
  <div class="grid two three">
   <div class="card"><span class="num">01</span><h3>Lead quality</h3><ul><li>Built for people ready to talk</li><li>Not the cheapest enquiry</li><li>Lead quality reviewed, not just cost</li></ul></div>
   <div class="card"><span class="num">02</span><h3>WhatsApp conversation campaigns</h3><ul><li>Sales and leads that start a chat</li><li>Customers go straight to WhatsApp</li><li>Cost per conversation tracked</li></ul></div>
@@ -237,7 +401,7 @@ footer a:hover{color:var(--amber)}
 <!-- RESULTS SLIDER -->
 <section id="work" class="light"><div class="wrap">
  <p class="label">Selected work</p>
- <h2>Real campaigns. Real numbers.</h2>
+ <h2>Selected campaigns, straight from Ads Manager.</h2>
  <p class="lead">Pick a client to see their campaigns. A "conversation" means someone started a WhatsApp or Messenger chat after seeing the ad. Figures come from Ads Manager over each full run. Tap a picture to enlarge it.</p>
  <div class="tabs" id="tabs" role="tablist" aria-label="Clients"></div>
  <div class="cl-head" aria-live="polite"><span class="tag" id="clTag"></span><h3 id="clName"></h3><div class="result" id="clRes"></div></div>
@@ -264,7 +428,7 @@ footer a:hover{color:var(--amber)}
   <!-- CLIENT 1: bzt.us -->
   <div class="card story">
    <div class="story-head">
-    <div class="dp" aria-hidden="true">B<img src="/assets/dp1.jpeg" alt="" loading="lazy" onerror="this.remove()"></div>
+    <div class="dp" aria-hidden="true">B<img src="assets/dp1.jpeg" alt="" loading="lazy" onerror="this.remove()"></div>
     <div><h3>Boostzone</h3><span class="handle">@bzt.us</span></div>
    </div>
    <p>US based web development services</p>
@@ -273,7 +437,7 @@ footer a:hover{color:var(--amber)}
   <!-- CLIENT 2: hnh_comfort_living -->
   <div class="card story">
    <div class="story-head">
-    <div class="dp" aria-hidden="true">H<img src="/assets/dp2.jpeg" alt="" loading="lazy" onerror="this.remove()"></div>
+    <div class="dp" aria-hidden="true">H<img src="assets/dp2.jpeg" alt="" loading="lazy" onerror="this.remove()"></div>
     <div><h3>H&h</h3><span class="handle">@hnh_comfort_living</span></div>
    </div>
    <p>UK based bedsheet E-Commerce store</p>
@@ -282,7 +446,7 @@ footer a:hover{color:var(--amber)}
   <!-- CLIENT 3: uptura_ -->
   <div class="card story">
    <div class="story-head">
-    <div class="dp" aria-hidden="true">U<img src="/assets/dp3.jpeg" alt="" loading="lazy" onerror="this.remove()"></div>
+    <div class="dp" aria-hidden="true">U<img src="assets/dp3.jpeg" alt="" loading="lazy" onerror="this.remove()"></div>
     <div><h3>Uptura</h3><span class="handle">@uptura_</span></div>
    </div>
    <p>US based SAAS product Company</p>
@@ -291,7 +455,7 @@ footer a:hover{color:var(--amber)}
   <!-- CLIENT 4: mavrixel -->
   <div class="card story">
    <div class="story-head">
-    <div class="dp" aria-hidden="true">M<img src="/assets/dp4.jpeg" alt="" loading="lazy" onerror="this.remove()"></div>
+    <div class="dp" aria-hidden="true">M<img src="assets/dp4.jpeg" alt="" loading="lazy" onerror="this.remove()"></div>
     <div><h3>Mavrixel</h3><span class="handle">@mavrixel</span></div>
    </div>
    <p>Graphic Designing Company</p>
@@ -300,7 +464,7 @@ footer a:hover{color:var(--amber)}
   <!-- CLIENT 5: theqomibazar_official -->
   <div class="card story">
    <div class="story-head">
-    <div class="dp" aria-hidden="true">T<img src="/assets/dp5.jpeg" alt="" loading="lazy" onerror="this.remove()"></div>
+    <div class="dp" aria-hidden="true">T<img src="assets/dp5.jpeg" alt="" loading="lazy" onerror="this.remove()"></div>
     <div><h3>Qomi_Bazar</h3><span class="handle">@theqomibazar_official</span></div>
    </div>
    <p>Electronics E-Commerce Store</p>
@@ -309,7 +473,7 @@ footer a:hover{color:var(--amber)}
   <!-- CLIENT 6: seren_scents_official -->
   <div class="card story">
    <div class="story-head">
-    <div class="dp" aria-hidden="true">S<img src="/assets/dp6.jpeg" alt="" loading="lazy" onerror="this.remove()"></div>
+    <div class="dp" aria-hidden="true">S<img src="assets/dp6.jpeg" alt="" loading="lazy" onerror="this.remove()"></div>
     <div><h3>Seren_scents</h3><span class="handle">@seren_scents_official</span></div>
    </div>
    <p>Perfume E-Commerce Store</p>
@@ -318,7 +482,7 @@ footer a:hover{color:var(--amber)}
   <!-- CLIENT 7: akhlaqfarm -->
   <div class="card story">
    <div class="story-head">
-    <div class="dp" aria-hidden="true">A<img src="/assets/dp7.jpeg" alt="" loading="lazy" onerror="this.remove()"></div>
+    <div class="dp" aria-hidden="true">A<img src="assets/dp7.jpeg" alt="" loading="lazy" onerror="this.remove()"></div>
     <div><h3>Akhlaq farm</h3><span class="handle">@akhlaqfarm</span></div>
    </div>
    <p>Livestock Farm</p>
@@ -327,7 +491,7 @@ footer a:hover{color:var(--amber)}
   <!-- CLIENT 8: mardcare_official -->
   <div class="card story">
    <div class="story-head">
-    <div class="dp" aria-hidden="true">M<img src="/assets/dp8.jpeg" alt="" loading="lazy" onerror="this.remove()"></div>
+    <div class="dp" aria-hidden="true">M<img src="assets/dp8.jpeg" alt="" loading="lazy" onerror="this.remove()"></div>
     <div><h3>Mardcare</h3><span class="handle">@mardcare_official</span></div>
    </div>
    <p>Men's skin care E-Commerce Store</p>
@@ -383,7 +547,7 @@ footer a:hover{color:var(--amber)}
 </div></section>
 </main>
 
-<footer><div class="wrap">
+<footer><div class="bigmark" aria-hidden="true">Muhammad Zeshan</div><div class="wrap">
  <span>&copy; <span id="y">2026</span> Muhammad Zeshan. All rights reserved.</span>
  <nav><a href="#services">Services</a><a href="#work">Work</a><a href="#stories">Success stories</a><a href="#why">Why me</a><a href="#contact">Contact</a></nav>
 </div></footer>
@@ -410,22 +574,22 @@ document.getElementById('lf').addEventListener('submit',function(e){
 });
 (function(){
  /* EDIT HERE: one entry per client. Add or remove pictures in "shots".
-    Put the image files in /assets/clients/ */
+    Put the image files in assets/clients/ */
  var CLIENTS=[
   {name:'US Web Development',tag:'Website Services · US',res:'88 Leads at about $18.18 each',shots:[
-   {img:'/assets/result1.jpeg',cap:'Campaign 1 · Engagement'},
-   {img:'/assets/result3.jpeg',cap:'Campaign 2 . Leads'},
-   {img:'/assets/result2.jpeg',cap:'Campaign 3 . Engagement'},
-   {img:'/assets/result4.jpeg',cap:'Campaign 4 . Leads'}]},
-  {name:'Digital Crochet Products',tag:'E-commerce . UAE',res:'16 Purchases at about AED 1.90 each',shots:[
-   {img:'/assets/crochet.jpeg',cap:'Campaign 1 · Sales'}]},
+   {img:'assets/result1.jpeg',cap:'Campaign 1 · Engagement'},
+   {img:'assets/result3.jpeg',cap:'Campaign 2 · Leads'},
+   {img:'assets/result2.jpeg',cap:'Campaign 3 · Engagement'},
+   {img:'assets/result4.jpeg',cap:'Campaign 4 · Leads'}]},
+  {name:'Digital Crochet Products',tag:'E-commerce · UAE',res:'16 Purchases at about AED 1.90 each',shots:[
+   {img:'assets/crochet.jpeg',cap:'Campaign 1 · Sales'}]},
   {name:'Book Sales',tag:'E-Commerce · Pakistan',res:'576 Purchases at about PKR 390.62 each',shots:[
-   {img:'/assets/b1.jpeg',cap:'Campaign 1 · Sales'},
-   {img:'/assets/b2.jpeg',cap:'Campaign 2 · Sales'},
-   {img:'/assets/b3.jpeg',cap:'Campaign 3 · Sales'}]},
+   {img:'assets/b1.jpeg',cap:'Campaign 1 · Sales'},
+   {img:'assets/b2.jpeg',cap:'Campaign 2 · Sales'},
+   {img:'assets/b3.jpeg',cap:'Campaign 3 · Sales'}]},
   /* CONFIRM CLIENT PERMISSION BEFORE PUBLISHING THIS ONE */
-  {name:'AI Website Services',tag:'Website Services · Pakistan',res:'201 conversations at PKR 102.14  each',shots:[
-   {img:'/assets/a1.jpeg',cap:'Campaign 1 · Engagement'}]}
+  {name:'AI Website Services',tag:'Website Services · Pakistan',res:'201 conversations at PKR 102.14 each',shots:[
+   {img:'assets/a1.jpeg',cap:'Campaign 1 · Engagement'}]}
  ];
  var t=document.getElementById('track'),dots=document.getElementById('dots'),ctrl=document.getElementById('ctrl'),tabs=document.getElementById('tabs');
  if(!t)return;
@@ -456,7 +620,6 @@ document.getElementById('lf').addEventListener('submit',function(e){
    body.innerHTML='<span class="tag"></span><h4></h4>';
    body.querySelector('.tag').textContent='Campaign '+(i+1)+' of '+c.shots.length;body.querySelector('h4').textContent=sh.cap;
    art.appendChild(btn);art.appendChild(body);t.appendChild(art);
-   art.appendChild(btn);art.appendChild(body);t.appendChild(art);
    var d=document.createElement('button');d.type='button';d.className='dot-b';d.setAttribute('aria-label','Go to picture '+(i+1));d.onclick=function(){auto=false;t.scrollTo({left:i*step()})};dots.appendChild(d);
   });
   t.style.scrollBehavior='';
@@ -479,6 +642,41 @@ document.getElementById('lf').addEventListener('submit',function(e){
  document.documentElement.classList.add('js');
  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12});
  document.querySelectorAll('.card,.stat,.why>div,.cbtn').forEach(function(el){el.classList.add('reveal');io.observe(el)});
+})();
+</script>
+
+<script>
+(function(){
+ var de=document.documentElement,reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+ de.classList.add('rf');
+ var hd=document.querySelector('header'),pg=document.getElementById('pg'),wa=document.querySelector('.wa-float');
+ function sc(){var y=window.scrollY,h=de.scrollHeight-innerHeight;hd.classList.toggle('sc',y>40);pg.style.transform='scaleX('+(h>0?Math.min(1,y/h):0)+')';wa.classList.toggle('on',y>520)}
+ addEventListener('scroll',sc,{passive:true});sc();
+ if(reduce||!('IntersectionObserver' in window))return;
+ /* headline: word-by-word rise */
+ var h=document.querySelector('.hero h1'),i=0;
+ (function walk(n){[].slice.call(n.childNodes).forEach(function(c){
+  if(c.nodeType===3){var f=document.createDocumentFragment();
+   c.textContent.split(/(\s+)/).forEach(function(p){if(!p)return;
+    if(/^\s+$/.test(p)){f.appendChild(document.createTextNode(' '))}
+    else{var w=document.createElement('span'),q=document.createElement('i');w.className='w';q.textContent=p;q.style.setProperty('--i',i++);w.appendChild(q);f.appendChild(w)}});
+   n.replaceChild(f,c)}
+  else if(c.nodeType===1)walk(c)})})(h);
+ /* count-up stats */
+ function fmt(c,v){return c.pre+v.toLocaleString('en-US',{minimumFractionDigits:c.d,maximumFractionDigits:c.d})+c.suf}
+ function run(el){var c=el._c,s=null;function f(ts){if(!s)s=ts;var p=Math.min(1,(ts-s)/1700);el.textContent=fmt(c,c.n*(1-Math.pow(1-p,4)));if(p<1)requestAnimationFrame(f);else el.textContent=c.t}requestAnimationFrame(f)}
+ var cio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){cio.unobserve(e.target);run(e.target)}})},{threshold:.6});
+ document.querySelectorAll('.stat strong').forEach(function(el){var t=el.textContent,m=t.match(/[\d,]+(\.\d+)?/);if(!m)return;
+  el._c={pre:t.slice(0,m.index),suf:t.slice(m.index+m[0].length),n:parseFloat(m[0].replace(/,/g,'')),d:m[1]?m[1].length-1:0,t:t};el.textContent=fmt(el._c,0);cio.observe(el)});
+ /* staggered reveals */
+ document.querySelectorAll('.reveal').forEach(function(el){var sib=[].filter.call(el.parentNode.children,function(c){return c.classList.contains('reveal')});el.style.setProperty('--d',(sib.indexOf(el)%4)*.09+'s')});
+ if(de.classList.contains('js')){
+  var rio=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');rio.unobserve(e.target)}})},{threshold:.15});
+  document.querySelectorAll('.label,h2,.lead,.note,.tabs,.cl-head,.slider,.formcard,.social,.bigmark').forEach(function(el){if(el.closest('.hero'))return;el.classList.add('rv');rio.observe(el)});
+ }
+ /* client switch: replay entrance */
+ var nm=document.getElementById('clName'),ch=document.querySelector('.cl-head'),tr=document.getElementById('track');
+ if(nm)new MutationObserver(function(){[ch,tr].forEach(function(el){el.classList.remove('swap');void el.offsetWidth;el.classList.add('swap')})}).observe(nm,{childList:true});
 })();
 </script>
 </body>
